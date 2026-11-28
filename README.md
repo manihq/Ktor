@@ -1,6 +1,6 @@
 # Customer Service (Ktor)
 
-[![Build](https://github.com/ManiRamesh18/Ktor/actions/workflows/build.yml/badge.svg)](https://github.com/ManiRamesh18/Ktor/actions/workflows/build.yml)
+[![Build](https://github.com/manihq/Ktor/actions/workflows/build.yml/badge.svg)](https://github.com/manihq/Ktor/actions/workflows/build.yml)
 
 A small REST API for managing customers, written in Kotlin with [Ktor 3](https://ktor.io). It's a compact example of how I like to structure a Ktor service: thin routes, rules in a service layer, storage behind an interface, and errors handled in one place.
 
